@@ -1,0 +1,41 @@
+[
+  {
+    "brand_name": "Metformin",
+    "generic_name": "Metformin",
+    "indications": "Type 2 diabetes mellitus",
+    "dosage_and_administration": "Take as directed by a clinician.",
+    "side_effects": "Nausea, diarrhea, stomach upset.",
+    "pregnancy_and_lactation": "Discuss with a clinician before use.",
+    "precautions_and_warnings": "Use with caution in kidney disease.",
+    "overdose_effects": "Seek urgent medical advice.",
+    "dosage_form": "Tablet",
+    "strength": "500 mg",
+    "unit_price": "10 BDT"
+  },
+  {
+    "brand_name": "Lisinopril",
+    "generic_name": "Lisinopril",
+    "indications": "High blood pressure and heart failure",
+    "dosage_and_administration": "Take once daily as prescribed.",
+    "side_effects": "Dizziness, cough, high potassium.",
+    "pregnancy_and_lactation": "Avoid in pregnancy unless advised.",
+    "precautions_and_warnings": "Monitor blood pressure and kidney function.",
+    "overdose_effects": "Seek urgent medical advice.",
+    "dosage_form": "Tablet",
+    "strength": "10 mg",
+    "unit_price": "12 BDT"
+  },
+  {
+    "brand_name": "Amoxicillin",
+    "generic_name": "Amoxicillin",
+    "indications": "Bacterial infection",
+    "dosage_and_administration": "Complete the full course as prescribed.",
+    "side_effects": "Diarrhea, rash, nausea.",
+    "pregnancy_and_lactation": "Discuss with a clinician.",
+    "precautions_and_warnings": "Check for allergies.",
+    "overdose_effects": "Seek urgent medical advice.",
+    "dosage_form": "Capsule",
+    "strength": "500 mg",
+    "unit_price": "15 BDT"
+  }
+]
